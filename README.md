@@ -8,7 +8,6 @@
 - **Desktop** — с JDK 17 выполните `./gradlew :demo:run` из корня проекта. В Windows используйте `gradlew.bat :demo:run`.
 - **iOS** — на macOS с JDK 17 откройте `iosApp/EasyDevKit.xcodeproj` в Xcode, выберите схему `EasyDevKit` и запустите её на симуляторе.
 
-## Статья и документация
+## Документация
 
-- [Первая часть на Хабре — как устроены эффекты EasyDevKit](https://habr.com/ru/articles/1119100/)
 - [Документация EasyDevKit 0.2.0 на avicorp.ru](https://www.avicorp.ru/index.php/ru?view=article&id=37:easydevkit-ru&catid=2)
